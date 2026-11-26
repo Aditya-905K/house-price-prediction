@@ -115,6 +115,4 @@ print(f"Predicted Price: ${model.predict(new_house)[0]:,.2f}")
 
 ## 📬 Connect
 
-**Aditya Kumar** — [[LinkedIn](https://www.linkedin.com/in/your-profile)](https://www.linkedin.com/in/aditya-kumar0015/) | [GitHub](https://github.com/your-username)
-
-⭐ If you found this helpful, consider starring the repo!
+**Aditya Kumar** — (https://www.linkedin.com/in/your-profile)](https://www.linkedin.com/in/aditya-kumar0015/)
