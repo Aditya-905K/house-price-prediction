@@ -37,11 +37,11 @@ The `Address` column was dropped because it is free text and not useful for a li
 
 | Metric | Value |
 |---|---|
-| R² Score (Linear Regression) | `[add value]` |
-| MAE | `[add value]` |
-| MSE | `[add value]` |
-| Best Ridge alpha | `[add value]` |
-| Final R² (Ridge) | `[add value]` |
+| R² Score (Linear Regression) | `0.9179971706834289` |
+| MAE | `80879.0972348982` |
+| MSE | `10089009300.894518` |
+| Best Ridge alpha | `1` |
+| Final R² (Ridge) | ` 0.91799142202412` |
 
 > Note: this dataset is clean and low-dimensional, so regularisation made little difference compared with plain Linear Regression.
 
@@ -115,6 +115,6 @@ print(f"Predicted Price: ${model.predict(new_house)[0]:,.2f}")
 
 ## 📬 Connect
 
-**Aditya Kumar** — [LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+**Aditya Kumar** — [[LinkedIn](https://www.linkedin.com/in/your-profile)](https://www.linkedin.com/in/aditya-kumar0015/) | [GitHub](https://github.com/your-username)
 
 ⭐ If you found this helpful, consider starring the repo!
